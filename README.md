@@ -1,6 +1,6 @@
 # Context, ontologies, and graphs — a walkthrough
 
-A self-contained, interactive HTML slide deck (56 slides) that builds a shared vocabulary for adding context to AI agents, and walks through when and how to use graphs on Databricks.
+A self-contained, interactive HTML slide deck (73 slides) that builds a shared vocabulary for adding context to AI agents, and walks through when and how to use graphs on Databricks.
 
 **Live deck:** https://chris-messer.github.io/graph-walkthrough-deck/
 
@@ -10,7 +10,7 @@ A self-contained, interactive HTML slide deck (56 slides) that builds a shared v
 - **Two ways to get more context:** interpreting the data you already have better, or uncovering new structure inside it, and why the two are independent decisions.
 - **Graphs on Databricks:** the four parts of working with a graph (extraction, storage, retrieval and analysis, visualization), why a graph does not require a graph database, and where partner graph databases fit.
 - **How-tos:** adding an enterprise ontology to agents, adding a domain ontology such as SNOMED CT, and powering agents with a deep domain knowledge graph.
-- **Appendix:** agent mode, GraphRAG, attribute lenses, and storage patterns for taxonomies and hierarchies.
+- **Appendix:** agent mode, GraphRAG, attribute lenses, storage patterns for taxonomies and hierarchies, and an ontology thesis: graph RAG over a small hand-built ontology versus loading all of it into context, and what a managed ontology adds.
 
 All example data in the deck is synthetic.
 
